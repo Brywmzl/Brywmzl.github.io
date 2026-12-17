@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+db.json
+*.log
+node_modules/
+public/
+.deploy*/
+*.bak
+.env*
+/_config.private.json
+/source/_drafts/
+/source/_posts/temp.md
+/source/_posts/Notes/Bt-Creat-ss-panel.md
+/source/_posts/Notes/Bookmark.md
